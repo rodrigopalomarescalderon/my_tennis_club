@@ -23,9 +23,12 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-ry@vlftrm2=24$s8twz=9cn$i6nx3$9#d9j*=p+p!_-aztb(nt'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "my-tennis-club-x26n.onrender.com",
+    "localhost",
+    "127.0.0.1"]
 
 
 # Application definition
